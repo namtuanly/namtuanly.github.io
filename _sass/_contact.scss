@@ -48,13 +48,48 @@
   span { color: $home-muted; font-size: 1rem; white-space: nowrap; }
 }
 
-.contact__map {
+.contact__map,
+.contact-map {
   display: block;
   width: 100%;
   height: 21rem;
   margin: 0 0 0.75rem;
   border: 0;
   background: #eef1f3;
+}
+
+/* pin and label on the map */
+.map-pin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+
+  svg { display: block; }
+}
+
+.map-station {
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: #24292f;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.map-pin-label {
+  padding: 6px 12px;
+  border-radius: $border-radius;
+  background: #fff;
+  box-shadow: 0 1px 5px rgba(#000, 0.3);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .page--contact .contact__more { font-weight: 500; }
