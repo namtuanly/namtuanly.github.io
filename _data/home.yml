@@ -9,16 +9,19 @@ publications:
     source: "Document Analysis and Recognition - ICDAR 2026, LNCS, pp. 629-644, 2026"
     link: https://doi.org/10.1007/978-3-032-36023-6_36
   - venue: AIED 2026
+    note: CORE rank A
     title: "Contrastive Network-Based Similarity for Zero-Shot Automatic Scoring of Very Short Handwritten Answers"
     authors: "**Nam Tuan Ly**, Hung Tuan Nguyen, Thanh-Nghia Truong, Masamitsu Ito, Masaki Nakagawa"
     source: "Artificial Intelligence in Education - AIED 2026, LNCS, pp. 132-140, 2026"
     link: https://doi.org/10.1007/978-3-032-29760-0_15
   - venue: IEEE Access 2026
+    note: Q1
     title: "Automatic Scoring System for Digitized Handwritten Answers"
     authors: "Tomo Asakura, Hung Tuan Nguyen, Thanh-Nghia Truong, Yoichi Tsuchida, Takahiro Yamamoto, Hiroshi Miyazawa, **Nam Tuan Ly**, et al."
     source: "IEEE Access, Vol. 14, pp. 25949-25967, 2026"
     link: https://doi.org/10.1109/ACCESS.2026.3663589
   - venue: WACV 2025
+    note: CORE rank A
     title: "TRH2TQA: Table Recognition with Hierarchical Relationships to Table Question-Answering on Business Table Images"
     authors: "Pongsakorn Jirachanchaisiri, **Nam Tuan Ly**, Atsuhiro Takasu"
     source: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision - WACV 2025, pp. 8844-8852, 2025"
