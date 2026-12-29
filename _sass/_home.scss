@@ -4,21 +4,14 @@
    one content column, a heavy rule under each heading, hairlines between rows
    ========================================================================== */
 
-@font-face { font-family: "Barlow"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/barlow/barlow-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/barlow/barlow-latin-400-italic.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/barlow/barlow-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Barlow"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/barlow/barlow-latin-600-normal.woff2") format("woff2"); }
-
-$home-ink: #1f2a33;
+$home-ink: $text-color;
 $home-muted: #57646e;
 $home-line: #d8dfe4;
-$home-link: #066a9e;
-$home-font: "Barlow", $sans-serif;
+$home-link: $link-color;
 $home-key: 10.5rem;
 
 .page--home {
   color: $home-ink;
-  font-family: $home-font;
   font-size: 1rem;
   line-height: 1.55;
 
@@ -32,8 +25,7 @@ $home-key: 10.5rem;
   }
 
   h1, h2, h3 {
-    font-family: $home-font;
-    font-weight: 600;
+    font-weight: 700;
     color: $home-ink;
   }
 
@@ -69,17 +61,17 @@ $home-key: 10.5rem;
     &:focus-visible { outline: 2px solid $home-link; outline-offset: 2px; }
   }
 
-  strong { font-weight: 600; }
+  strong { font-weight: 700; }
 }
 
 .page--home .home__headline {
   margin: 0 0 1.25rem;
-  max-width: 34rem;
-  font-size: 2.25rem;
-  line-height: 1.15;
+  text-wrap: balance;
+  font-size: 2rem;
+  line-height: 1.2;
   letter-spacing: -0.01em;
 
-  @include breakpoint(max-width $small) { font-size: 1.75rem; }
+  @include breakpoint(max-width $small) { font-size: 1.625rem; }
 }
 
 .page--home .home__more { margin-top: 1rem; }
@@ -149,7 +141,7 @@ $home-key: 10.5rem;
   }
 }
 
-.row__title { font-weight: 600; }
+.row__title { font-weight: 500; }
 
 .page--home a.row__title {
   text-decoration: none;
