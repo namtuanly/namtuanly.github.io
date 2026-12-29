@@ -69,6 +69,18 @@ redirect_from:
 
 <p class="home__interests"><strong>Research interests:</strong> Deep Learning, Computer Vision, Large Language Models (LLMs), Vision-Language Models (VLMs), Document Analysis and Recognition, AI for Tourism, AI for Education.</p>
 
+<h2>Experience</h2>
+{% include home-rows.html items=site.data.home.experience %}
+
+<h2>Education</h2>
+{% include home-rows.html items=site.data.home.education %}
+
+<h2>Grants</h2>
+{% include home-rows.html items=site.data.home.grants %}
+
+<h2>Teaching</h2>
+{% include home-lists.html groups=site.data.home.teaching %}
+
 <h2>Selected Publications</h2>
 <div class="rows">
   {% for pub in site.data.home.publications %}
@@ -84,15 +96,6 @@ redirect_from:
 </div>
 <p class="home__more">My full publications can be found on the <a href="{{ site.url }}/publications/">publications page</a> or <a href="{{ site.author.googlescholar }}">my Google Scholar</a>.</p>
 
-<h2>Experience</h2>
-{% include home-rows.html items=site.data.home.experience %}
-
-<h2>Education</h2>
-{% include home-rows.html items=site.data.home.education %}
-
-<h2>Grants</h2>
-{% include home-rows.html items=site.data.home.grants %}
-
 <h2>Awards and Honors</h2>
 {% include home-rows.html items=site.data.home.awards %}
 
@@ -101,9 +104,6 @@ redirect_from:
 
 <h3>Travel grants</h3>
 {% include home-rows.html items=site.data.home.travel_grants %}
-
-<h2>Teaching</h2>
-{% include home-lists.html groups=site.data.home.teaching %}
 
 <h2>Academic Services</h2>
 {% include home-lists.html groups=site.data.home.services %}

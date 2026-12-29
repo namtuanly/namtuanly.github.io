@@ -15,7 +15,7 @@ publications:
     source: "Artificial Intelligence in Education - AIED 2026, LNCS, pp. 132-140, 2026"
     link: https://doi.org/10.1007/978-3-032-29760-0_15
   - venue: IEEE Access 2026
-    note: Q1
+    note: Q1 (SJR)
     title: "Automatic Scoring System for Digitized Handwritten Answers"
     authors: "Tomo Asakura, Hung Tuan Nguyen, Thanh-Nghia Truong, Yoichi Tsuchida, Takahiro Yamamoto, Hiroshi Miyazawa, **Nam Tuan Ly**, et al."
     source: "IEEE Access, Vol. 14, pp. 25949-25967, 2026"
@@ -39,7 +39,7 @@ publications:
     source: "Document Analysis and Recognition - ICDAR 2021, LNCS, pp. 191-204, 2021"
     link: https://doi.org/10.1007/978-3-030-86549-8_13
   - venue: Pattern Recognition Letters 2020
-    note: Q1
+    note: Q1 (SJR)
     title: "An Attention-Based Row-Column Encoder-Decoder Model for Text Recognition in Japanese Historical Documents"
     authors: "**Nam Tuan Ly**, Cuong Tuan Nguyen, Masaki Nakagawa"
     source: "Pattern Recognition Letters, Vol. 136, pp. 134-141, 2020"
