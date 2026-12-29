@@ -10,6 +10,11 @@ $home-line: #d8dfe4;
 $home-link: $link-color;
 $home-key: 10.5rem;
 
+/* text may use the full column (no empty strip on the right) */
+.page--wide {
+  @include breakpoint($large) { padding-right: 0; }
+}
+
 .page--home {
   color: $home-ink;
   font-size: 1rem;
@@ -47,9 +52,13 @@ $home-key: 10.5rem;
     line-height: 1.3;
   }
 
-  p {
-    margin: 0 0 1rem;
-    max-width: 46rem;
+  p { margin: 0 0 1rem; }
+
+  /* running text fills the column and lines up with the rules on both sides */
+  .page__content > p {
+    text-wrap: pretty;
+
+    @include breakpoint($medium) { text-align: justify; }
   }
 
   a {
