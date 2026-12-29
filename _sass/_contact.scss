@@ -1,0 +1,83 @@
+/* ==========================================================================
+   CONTACT PAGE
+   Two columns of ruled blocks, then a full-width row of profile links
+   ========================================================================== */
+
+.page--contact {
+  .page__content { float: none; max-width: 56rem; }
+  .page__title { margin-bottom: 1.75rem; }
+
+  h2 {
+    margin: 0 0 1rem;
+    padding: 0;
+    border: 0;
+    color: $home-muted;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+
+  p { margin: 0 0 0.75rem; }
+  address { margin: 0; font-style: normal; line-height: 1.75; }
+  a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 3rem;
+
+  @include breakpoint($medium) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+.contact__block {
+  padding: 1.5rem 0 2rem;
+  border-top: 1px solid #aeb9c1;
+}
+
+.contact__block--full { grid-column: 1 / -1; }
+
+.page--contact .contact__big {
+  margin-bottom: 0.6rem;
+  font-size: 1.375rem;
+  line-height: 1.35;
+
+  a { text-decoration: none; &:hover { text-decoration: underline; } }
+  span { color: $home-muted; font-size: 1rem; white-space: nowrap; }
+}
+
+.contact__map {
+  display: block;
+  width: 100%;
+  height: 16rem;
+  margin: 0 0 0.75rem;
+  border: 0;
+  background: #eef1f3;
+}
+
+.page--contact .contact__more { font-weight: 500; }
+
+.page--contact .contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li { margin: 0; }
+
+  a {
+    display: block;
+    padding: 0.45rem 1rem;
+    border-radius: $border-radius;
+    background: #e8f0fb;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover { background: #d3e3f8; }
+  }
+}
