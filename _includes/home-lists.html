@@ -1,0 +1,12 @@
+<div class="rows">
+  {% for group in include.groups %}
+  <div class="row">
+    <div class="row__key">{{ group.place }}</div>
+    <ul class="row__list">
+      {% for item in group.items_list %}
+      <li><span>{{ item.name | markdownify | remove: "<p>" | remove: "</p>" }}</span>{% if item.date %}<span class="row__when">{{ item.date }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</div>
