@@ -21,7 +21,7 @@ Deep Learning, Computer Vision, Large Language Models (LLMs), Vision-Language Mo
 * Visiting Associate Professor, Tokyo University of Agriculture and Technology, Japan, Apr. 2026 ~ Present.
 * Assistant Professor, Tokyo University of Agriculture and Technology, Japan, Apr. 2023 ~ Mar. 2026.
 * Postdoctoral Researcher, National Institute of Informatics, Japan, Nov. 2021 ~ Mar. 2023.
-* Visiting Researcher, Concordia University, Canada, Oct. 2019 ~ Nov. 2019.
+* Visiting Researcher, Concordia University, Canada, Oct. 2019 ~ Dec. 2019.
 
 ## Education
 * Ph.D., Tokyo University of Agriculture and Technology, Japan, Oct. 2018 ~ Sep. 2021.
@@ -77,6 +77,8 @@ My full publications can be found on the [publications page](https://namtuanly.g
 * ROIS-DS Center for Open Data in the Humanities (CODH), Hakodate, Hokkaido, Jan. 2018.
 
 ## Academic Services
++ Guest Editor:
+  - *Humanities and Social Sciences Communications* (Springer Nature), Oct. 2026 ~ Present.
 + Program Committee Member:
   - The Conference on Neural Information Processing Systems (NeurIPS), 2026 ~ Present.
   - The European Conference on Computer Vision (ECCV), 2026 ~ Present.
@@ -93,7 +95,6 @@ My full publications can be found on the [publications page](https://namtuanly.g
   - Engineering Applications of Artificial Intelligence.
   - Applied Soft Computing.
   - International Journal on Document Analysis and Recognition (IJDAR).
-  - Humanities and Social Sciences Communications.
 + Sub-reviewer:
   - IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
   - Pattern Recognition Letters.
