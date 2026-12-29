@@ -1,0 +1,11 @@
+<div class="rows">
+  {% for item in include.items %}
+  <div class="row">
+    <div class="row__key">{{ item.date }}</div>
+    <div class="row__body">
+      <div class="row__title">{{ item.title }}</div>
+      {% if item.detail %}<div class="row__detail">{{ item.detail | markdownify | remove: "<p>" | remove: "</p>" }}</div>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</div>

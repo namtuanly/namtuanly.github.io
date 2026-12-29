@@ -1,0 +1,187 @@
+# Content of the Home page (_pages/about.html).
+# To update the page, edit the lists below. Newest items come first.
+
+publications:
+  - venue: ICDAR 2026
+    note: CORE rank A
+    title: "Multilingual Table Recognition: A Benchmark Dataset and A Local-Global Hybrid Model"
+    authors: "**Nam Tuan Ly**, Atsuhiro Takasu, Masaki Nakagawa"
+    source: "Document Analysis and Recognition - ICDAR 2026, LNCS, pp. 629-644, 2026"
+    link: https://doi.org/10.1007/978-3-032-36023-6_36
+  - venue: AIED 2026
+    title: "Contrastive Network-Based Similarity for Zero-Shot Automatic Scoring of Very Short Handwritten Answers"
+    authors: "**Nam Tuan Ly**, Hung Tuan Nguyen, Thanh-Nghia Truong, Masamitsu Ito, Masaki Nakagawa"
+    source: "Artificial Intelligence in Education - AIED 2026, LNCS, pp. 132-140, 2026"
+    link: https://doi.org/10.1007/978-3-032-29760-0_15
+  - venue: IEEE Access 2026
+    title: "Automatic Scoring System for Digitized Handwritten Answers"
+    authors: "Tomo Asakura, Hung Tuan Nguyen, Thanh-Nghia Truong, Yoichi Tsuchida, Takahiro Yamamoto, Hiroshi Miyazawa, **Nam Tuan Ly**, et al."
+    source: "IEEE Access, Vol. 14, pp. 25949-25967, 2026"
+    link: https://doi.org/10.1109/ACCESS.2026.3663589
+  - venue: WACV 2025
+    title: "TRH2TQA: Table Recognition with Hierarchical Relationships to Table Question-Answering on Business Table Images"
+    authors: "Pongsakorn Jirachanchaisiri, **Nam Tuan Ly**, Atsuhiro Takasu"
+    source: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision - WACV 2025, pp. 8844-8852, 2025"
+    link: https://doi.org/10.1109/WACV61041.2025.00857
+  - venue: ICDAR 2023
+    note: CORE rank A
+    title: "An End-to-End Local Attention Based Model for Table Recognition"
+    authors: "**Nam Tuan Ly**, Atsuhiro Takasu"
+    source: "Document Analysis and Recognition - ICDAR 2023, LNCS, pp. 20-36, 2023"
+    link: https://doi.org/10.1007/978-3-031-41679-8_2
+  - venue: ICDAR 2021
+    note: CORE rank A
+    title: "2D Self-attention Convolutional Recurrent Network for Offline Handwritten Text Recognition"
+    authors: "**Nam Tuan Ly**, Hung Tuan Nguyen, Masaki Nakagawa"
+    source: "Document Analysis and Recognition - ICDAR 2021, LNCS, pp. 191-204, 2021"
+    link: https://doi.org/10.1007/978-3-030-86549-8_13
+  - venue: Pattern Recognition Letters 2020
+    note: Q1
+    title: "An Attention-Based Row-Column Encoder-Decoder Model for Text Recognition in Japanese Historical Documents"
+    authors: "**Nam Tuan Ly**, Cuong Tuan Nguyen, Masaki Nakagawa"
+    source: "Pattern Recognition Letters, Vol. 136, pp. 134-141, 2020"
+    link: https://doi.org/10.1016/j.patrec.2020.05.026
+  - venue: ICDAR 2019
+    note: CORE rank A
+    title: "An Attention-Based End-to-End Model for Multiple Text Lines Recognition in Japanese Historical Documents"
+    authors: "**Nam Tuan Ly**, Cuong Tuan Nguyen, Masaki Nakagawa"
+    source: "Proceedings of the 15th International Conference on Document Analysis and Recognition - ICDAR 2019, pp. 629-634, 2019"
+    link: https://doi.org/10.1109/ICDAR.2019.00106
+  - venue: IEICE Trans. 2019
+    title: "Recognition of Anomalously Deformed Kana Sequences in Japanese Historical Documents"
+    authors: "**Nam Tuan Ly**, Kha Cong Nguyen, Cuong Tuan Nguyen, Masaki Nakagawa"
+    source: "IEICE Transactions on Information and Systems, Vol. E102-D, No. 8, pp. 1554-1564, 2019"
+    link: https://doi.org/10.1587/transinf.2018EDP7361
+  - venue: ICDAR 2017
+    note: CORE rank A
+    title: "Deep Convolutional Recurrent Network for Segmentation-Free Offline Handwritten Japanese Text Recognition"
+    authors: "**Nam Tuan Ly**, Cuong Tuan Nguyen, Kha Cong Nguyen, Masaki Nakagawa"
+    source: "Proceedings of the 14th IAPR International Conference on Document Analysis and Recognition - ICDAR 2017, Vol. 7, pp. 5-9, 2017"
+    link: https://doi.org/10.1109/ICDAR.2017.357
+
+experience:
+  - date: Apr. 2026 – Present
+    title: Associate Professor
+    detail: Tokyo Metropolitan University, Japan
+  - date: Apr. 2026 – Present
+    title: Visiting Associate Professor
+    detail: Tokyo University of Agriculture and Technology, Japan
+  - date: Apr. 2023 – Mar. 2026
+    title: Assistant Professor
+    detail: Tokyo University of Agriculture and Technology, Japan
+  - date: Nov. 2021 – Mar. 2023
+    title: Postdoctoral Researcher
+    detail: National Institute of Informatics, Japan
+  - date: Oct. 2019 – Dec. 2019
+    title: Visiting Researcher
+    detail: Concordia University, Canada
+
+education:
+  - date: Oct. 2018 – Sep. 2021
+    title: Ph.D.
+    detail: Tokyo University of Agriculture and Technology, Japan
+  - date: Oct. 2016 – Sep. 2018
+    title: M.Sc.
+    detail: Tokyo University of Agriculture and Technology, Japan
+  - date: Aug. 2013
+    title: B.Sc.
+    detail: Hanoi University of Science and Technology, Vietnam
+
+grants:
+  - date: Apr. 2024 – Mar. 2027
+    title: "Structure-Focused Multi-task Learning Approach for Structural Pattern Recognition and Analysis"
+    detail: "JSPS KAKENHI Grant-in-Aid for Early-Career Scientists, No. [24K20789](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K20789/) (Principal Investigator)"
+  - date: Jul. 2024 – Mar. 2025
+    title: "Multi-task Learning Approach for Analyzing Structure Patterns in Document Images"
+    detail: "ROIS NII Open Collaborative Research 2024, National Institute of Informatics (Principal Investigator)"
+  - date: Jul. 2023 – Mar. 2024
+    title: "Table Analysis in Documents in Multiple Languages"
+    detail: "ROIS NII Open Collaborative Research 2023, National Institute of Informatics (Principal Investigator)"
+
+awards:
+  - date: Aug. 2026
+    title: "First Place in Subtask 2 (JSON)"
+    detail: "SciClaimEval Pilot Task: Cross-modal Claim Verification in Scientific Papers, NTCIR-19"
+  - date: Aug. 2026
+    title: "Second Place in Subtask 1 (Table IE)"
+    detail: "DAGRI Pilot Task: Data Analytics for aGRicultural Information, NTCIR-19"
+  - date: Sep. 2024
+    title: "Runner-up, Non-Student Paper Awards"
+    detail: "“Two Experiments for Automatic Scoring of Handwritten Descriptive Answers”, IAPR International Workshop on Document Analysis Systems (DAS 2024)"
+  - date: Apr. 2023
+    title: "Runner-up, Competition on Visual Question Answering on Business Document Images (VQAonBD2023)"
+    detail: "ICDAR 2023"
+  - date: Aug. 2018
+    title: "Nominee, Best Student Paper Award"
+    detail: "The 16th International Conference on Frontiers in Handwriting Recognition (ICFHR 2018)"
+  - date: Apr. 2018
+    title: "President’s Award for Students"
+    detail: "Tokyo University of Agriculture and Technology"
+  - date: Jan. 2018
+    title: "PRMU CH Award"
+    detail: "“Recognizing anomalously deformed Kana by Deep Convolutional Recurrent Network”, The Special Interest Group of Computers and the Humanities (Information Processing Society of Japan)"
+  - date: Dec. 2017
+    title: "Best Algorithm Award, The 21st PRMU Algorithm Contest"
+    detail: "The Special Interest Group of Pattern Recognition and Media Understanding (IEICE Japan)"
+  - date: Nov. 2017
+    title: "The IAPR Best Paper Award"
+    detail: "The 4th International Workshop on Historical Document Imaging and Processing (HIP2017)"
+
+scholarships:
+  - date: Apr. 2017 – Sep. 2021
+    title: Hirose International Scholarship Foundation
+  - date: Apr. 2016 – Mar. 2017
+    title: JIRITSU
+
+travel_grants:
+  - date: Aug. 2023 – Oct. 2023
+    title: Overseas Travel Grant
+    detail: The Telecommunications Advancement Foundation
+  - date: Sep. 2019
+    title: ROIS-DS Center for Open Data in the Humanities (CODH)
+    detail: Sydney, Australia
+  - date: Jan. 2018
+    title: ROIS-DS Center for Open Data in the Humanities (CODH)
+    detail: Hakodate, Hokkaido
+
+teaching:
+  - place: Tokyo Metropolitan University
+    items_list:
+      - name: Introduction to Data Science
+      - name: Data Science Practice
+      - name: Deep Learning
+      - name: Introduction to AI and Large Language Models
+
+services:
+  - place: Guest Editor
+    items_list:
+      - name: "*Humanities and Social Sciences Communications* (Springer Nature)"
+        date: Oct. 2026 – Present
+  - place: Program Committee Member
+    items_list:
+      - name: The Conference on Neural Information Processing Systems (NeurIPS)
+        date: 2026 – Present
+      - name: The European Conference on Computer Vision (ECCV)
+        date: 2026 – Present
+      - name: The IAPR International Workshop on Document Analysis Systems (DAS)
+        date: 2026 – Present
+      - name: The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+        date: 2025 – Present
+      - name: The International Conference on Document Analysis and Recognition (ICDAR)
+        date: 2023 – Present
+      - name: The Workshop on Intelligent Cross-Data Analysis and Retrieval, ACM ICMR
+        date: 2023 – 2024
+      - name: Special Session on Deep Learning and Applications for Industry 4.0, ICCCI
+        date: 2020 – 2021
+  - place: Journal Reviewer
+    items_list:
+      - name: International Journal of Computer Vision (IJCV)
+      - name: Pattern Recognition
+      - name: ACM Computing Surveys
+      - name: Expert Systems with Applications
+      - name: Engineering Applications of Artificial Intelligence
+      - name: Applied Soft Computing
+      - name: International Journal on Document Analysis and Recognition (IJDAR)
+  - place: Professional Memberships
+    items_list:
+      - name: IAPR, IEICE
