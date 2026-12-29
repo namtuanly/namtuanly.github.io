@@ -3,6 +3,7 @@ permalink: /contact/
 title: "Contact"
 excerpt: "Contact me"
 author_profile: true
+classes: page--wide
 ---
 Contact information is below, including email and various web services. 
 
