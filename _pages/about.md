@@ -63,7 +63,7 @@ My full publications can be found on the [publications page](https://namtuanly.g
 * Runner-up, Competition on Visual Question Answering on Business Document Images (VQAonBD2023), ICDAR 2023, Apr. 2023.
 * Nominee, Best Student Paper Award, The 16th International Conference on Frontiers in Handwriting Recognition (ICFHR 2018), Aug. 2018.
 * President's Award for Students, Tokyo University of Agriculture and Technology, Apr. 2018.
-* PRMU CH Award, "Recognizing anomalously deformed Kana by Deep Convolutional Recurrent Network", The Special Interest Group of Computers and the Humanities (Information Processing Society of Japan), Feb. 2018.
+* PRMU CH Award, "Recognizing anomalously deformed Kana by Deep Convolutional Recurrent Network", The Special Interest Group of Computers and the Humanities (Information Processing Society of Japan), Jan. 2018.
 * Best Algorithm Award, The 21st PRMU Algorithm Contest, The Special Interest Group of Pattern Recognition and Media Understanding (IEICE Japan), Dec. 2017.
 * The IAPR Best Paper Award, The 4th International Workshop on Historical Document Imaging and Processing (HIP2017), Nov. 2017.
 
