@@ -164,15 +164,15 @@ services:
     items_list:
       - name: The International Conference on Artificial Intelligence in Education (AIED, CORE Rank A)
         date: 2027 – Present
-      - name: The Conference on Neural Information Processing Systems (NeurIPS)
+      - name: The Conference on Neural Information Processing Systems (NeurIPS, CORE Rank A*)
         date: 2026 – Present
-      - name: The European Conference on Computer Vision (ECCV)
+      - name: The European Conference on Computer Vision (ECCV, CORE Rank A*)
         date: 2026 – Present
-      - name: The IAPR International Workshop on Document Analysis Systems (DAS)
+      - name: The IAPR International Workshop on Document Analysis Systems (DAS, CORE Rank B)
         date: 2026 – Present
-      - name: The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+      - name: The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR, CORE Rank A*)
         date: 2025 – Present
-      - name: The International Conference on Document Analysis and Recognition (ICDAR)
+      - name: The International Conference on Document Analysis and Recognition (ICDAR, CORE Rank A)
         date: 2023 – Present
       - name: The Workshop on Intelligent Cross-Data Analysis and Retrieval, ACM ICMR
         date: 2023 – 2024
