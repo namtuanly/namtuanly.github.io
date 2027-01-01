@@ -162,6 +162,8 @@ services:
         date: Oct. 2026 – Present
   - place: Program Committee Member
     items_list:
+      - name: The International Conference on Artificial Intelligence in Education (AIED, CORE Rank A)
+        date: 2027 – Present
       - name: The Conference on Neural Information Processing Systems (NeurIPS)
         date: 2026 – Present
       - name: The European Conference on Computer Vision (ECCV)
