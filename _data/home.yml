@@ -130,6 +130,15 @@ awards:
     title: "The IAPR Best Paper Award"
     detail: "The 4th International Workshop on Historical Document Imaging and Processing (HIP2017)"
 
+# published applications, not granted patents
+patents:
+  - date: Mar. 2026
+    title: "Scoring System and Scoring Method"
+    detail: "Japanese Patent Application Publication No. [2026-036553](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202603003157338915), filed in Aug. 2024"
+  - date: Sep. 2025
+    title: "Automatic Scoring Device, Program, and System"
+    detail: "Japanese Patent Application Publication No. [2025-132677](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202503000957773990), filed in Feb. 2024"
+
 scholarships:
   - date: Apr. 2017 – Sep. 2021
     title: Hirose International Scholarship Foundation
